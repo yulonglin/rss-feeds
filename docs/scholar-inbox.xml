@@ -9,7 +9,28 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <atom:link href="https://feeds.yulonglin.com/scholar-inbox.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://www.scholar-inbox.com/" rel="via" type="text/html" />
-    <lastBuildDate>Thu, 26 Nov 2026 13:22:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:36:28 +0000</lastBuildDate>
+    <item>
+      <title>Scholar Inbox, 30 Nov 2026: 5 papers</title>
+      <link>https://www.scholar-inbox.com/</link>
+      <guid isPermaLink="false">scholar-inbox:a18cb9e43dd6b40a</guid>
+      <pubDate>Mon, 30 Nov 2026 12:36:28 +0000</pubDate>
+      <dc:creator>Scholar Inbox</dc:creator>
+      <category>Paper digest</category>
+      <description>• Benign Reinforcement Learning Can Amplify Latent Backdoors
+• When Do Language Models Cross the Line? A Criminological Framework and Cross-Risk Evaluation of Out-of-Bounds Behavior
+• Large Language Model Failures from Hallucination to Homogenization Are Different Facets of Miscalibration
+• Advising or Convincing? Language Models Covertly Steer Advice Toward Their Own Opinions
+• Can an LLM Find a Backdoor by Reading a Model's Weights? Reviewing Finetuned Updates from a One-Page Summary of the Weight Change</description>
+      <content:encoded>&lt;p&gt;Matched 86 of 2509 new papers; the top 5 are below.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=Benign+Reinforcement+Learning+Can+Amplify+Latent+Backdoors&amp;amp;searchtype=title"&gt;&lt;strong&gt;Benign Reinforcement Learning Can Amplify Latent Backdoors&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Chen Lai, Nicholas Carlini, Javier Rando, Yiming Zhang&lt;br&gt;&lt;small&gt;ArXiv 2026 (November 25) · relevance 97&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=When+Do+Language+Models+Cross+the+Line%3F+A+Criminological+Framework+and+Cross-Risk+Evaluation+of+Out-of-Bounds+Behavior&amp;amp;searchtype=title"&gt;&lt;strong&gt;When Do Language Models Cross the Line? A Criminological Framework and Cross-Risk Evaluation of Out-of-Bounds Behavior&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Rui Qi, Ru Zhang, Bowen Sun, Weibing Wang, Yukuan Su, Kunyu Wu, Yong Peng, Fan Yang, Jianyi Liu, ..., Gongshen Liu&lt;br&gt;&lt;small&gt;ArXiv 2026 (November 27) · relevance 94&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=Large+Language+Model+Failures+from+Hallucination+to+Homogenization+Are+Different+Facets+of+Miscalibration&amp;amp;searchtype=title"&gt;&lt;strong&gt;Large Language Model Failures from Hallucination to Homogenization Are Different Facets of Miscalibration&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Tiancheng Hu, Caiqi Zhang, Dirk Hovy, Nigel Collier&lt;br&gt;&lt;small&gt;ArXiv 2026 (November 25) · relevance 92&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=Advising+or+Convincing%3F+Language+Models+Covertly+Steer+Advice+Toward+Their+Own+Opinions&amp;amp;searchtype=title"&gt;&lt;strong&gt;Advising or Convincing? Language Models Covertly Steer Advice Toward Their Own Opinions&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Rohan N. Pradhan, Michael Fore, Adam Weinberger, Adam Wells, Steve Goley&lt;br&gt;&lt;small&gt;ArXiv 2026 (November 25) · relevance 91&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=Can+an+LLM+Find+a+Backdoor+by+Reading+a+Model%27s+Weights%3F+Reviewing+Finetuned+Updates+from+a+One-Page+Summary+of+the+Weight+Change&amp;amp;searchtype=title"&gt;&lt;strong&gt;Can an LLM Find a Backdoor by Reading a Model's Weights? Reviewing Finetuned Updates from a One-Page Summary of the Weight Change&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Fatih Bulut&lt;br&gt;&lt;small&gt;ArXiv 2026 (November 26) · relevance 90&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;/ol&gt;</content:encoded>
+    </item>
     <item>
       <title>Scholar Inbox, 26 Nov 2026: 5 papers</title>
       <link>https://www.scholar-inbox.com/</link>
