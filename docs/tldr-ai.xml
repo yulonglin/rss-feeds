@@ -9,7 +9,77 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <atom:link href="https://feeds.yulonglin.com/tldr-ai.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://tldr.tech/ai" rel="via" type="text/html" />
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI’s manifestos 📜, Anthropic delays pretraining ⏳, Google flips Anthropic 📈</title>
+      <link>https://tldr.tech/ai/2026-12-01</link>
+      <guid isPermaLink="true">https://tldr.tech/ai/2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>TLDR</dc:creator>
+      <category>TLDR AI</category>
+      <description>• Dario Amodei Calls to Pace the Frontier
+• People must remain in control of the future
+• Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026
+• Inside GitHub Copilot Code Review
+• Initial Weights an LLM Can Write as Code
+• Safety-case-based pacing is the wrong way to slow frontier AI right now
+• Belfort's Bel-0 Never Sees the Prompt
+• Project C2: new AWS technique spots the rare bugs the most advanced models miss
+• Looped Models are Fast Multi-Token Predictors
+• Become a founding member of TLDR's community
+• Cursor has been officially Grok-ified
+• Do you own local AI hardware? What do you use it for, and was it worth it?
+• OpenAI Shares Perplexity As Measure of Intelligence
+• AWS Quick's New AI-Native Productivity Tools
+• Olmicro: Efficient Hybrid Models
+• Mistral Multimodal Embed
+• AI Is Now Smarter Than George Hotz
+• Claude projects now in beta on Team and Enterprise plans
+• Google Adds an AI Training Opt-Out for Search History</description>
+      <content:encoded>&lt;h3&gt;🚀 Headlines &amp;amp; Launches&lt;/h3&gt;
+&lt;h4&gt;&lt;a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2"&gt;Dario Amodei Calls to Pace the Frontier&lt;/a&gt; &lt;small&gt;· 14 minute read&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;Anthropic delayed pretraining of its next model from November to January, mainly to improve security and alignment. CEO Dario Amodei also proposed frontier AI laws, such as a wait of perhaps 60 to 90 days before a much more capable model can help improve future models.&lt;/p&gt;
+&lt;h4&gt;&lt;a href="https://openai.com/index/people-must-remain-in-control-of-the-future/"&gt;People must remain in control of the future&lt;/a&gt; &lt;small&gt;· 4 minute read&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;OpenAI believes that AI should maximize human empowerment and ensure that people remain in control of the future. The company believes it needs to continue building smarter AI, but it must preserve individual agency, freedom, and humanity&amp;#x27;s control over its own future. It has proposed evolving limits on how smart superintelligence becomes relative to people, and capability thresholds where sufficient safeguards will need to be demonstrated. OpenAI has committed to publishing its perplexity progress over time to help establish a shared measure of AI progress.&lt;/p&gt;
+&lt;h4&gt;&lt;a href="https://x.com/OpenRouter/status/2127441848339988867"&gt;Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026&lt;/a&gt; &lt;small&gt;· 1 minute read&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;Google was also the top model maker by total spend across the platform. Gemini Neon 4 is now available on OpenRouter. A chart showing the share of dollars spent on models from Google and Anthropic daily on OpenRouter since October 1 is available.&lt;/p&gt;
+&lt;h3&gt;🧠 Deep Dives &amp;amp; Analysis&lt;/h3&gt;
+&lt;h4&gt;&lt;a href="https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"&gt;Inside GitHub Copilot Code Review&lt;/a&gt; &lt;small&gt;· 14 minute read&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;GitHub rebuilt Copilot code review to run several independent AI reviewers on different models, then merge their findings into one review.&lt;/p&gt;
+&lt;h4&gt;&lt;a href="https://weights-as-code.pages.dev/"&gt;Initial Weights an LLM Can Write as Code&lt;/a&gt; &lt;small&gt;· 3 minute read&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;A program written by Gemini 4 Neon can build over 97% of a small language model from text statistics, with only a small network left to train. The result beats a same-size standard model on held-out text and can learn new facts without retraining.&lt;/p&gt;
+&lt;h4&gt;&lt;a href="https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the"&gt;Safety-case-based pacing is the wrong way to slow frontier AI right now&lt;/a&gt; &lt;small&gt;· 9 minute read&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;Requiring a safety case before each frontier deployment would miss risks like stolen model weights, and today&amp;#x27;s evaluations cannot reliably show a capable model is safe. That mix is likely to produce safetywashing, so the authors want stopgap limits instead, such as a six-month ban on using new models for AI R&amp;amp;D.&lt;/p&gt;
+&lt;h3&gt;👨‍💻 Engineering &amp;amp; Research&lt;/h3&gt;
+&lt;h4&gt;&lt;a href="https://belfortlabs.com/blog/bel-0"&gt;Belfort&amp;#x27;s Bel-0 Never Sees the Prompt&lt;/a&gt; &lt;small&gt;· 3 minute read&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;Bel-0 is a research preview that runs Llama 3.1 8B entirely on encrypted data, so the provider never sees the prompt or the answer.&lt;/p&gt;
+&lt;h4&gt;&lt;a href="https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss"&gt;Project C2: new AWS technique spots the rare bugs the most advanced models miss&lt;/a&gt; &lt;small&gt;· 6 minute read&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;Amazon&amp;#x27;s Project Code Confidence (Project C2) combines large language models with automated reasoning to find hard-to-find bugs. AWS used it to find 800 bugs across 22 popular open source projects. Fixes have been shared with maintainers. AWS is opening Project C2 to select customers and plans to expand access over time.&lt;/p&gt;
+&lt;h4&gt;&lt;a href="https://arxiv.org/abs/2611.33896"&gt;Looped Models are Fast Multi-Token Predictors&lt;/a&gt; &lt;small&gt;· 1 minute read&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;Shallow loops can be predictive of several future tokens. This can be leveraged to drastically accelerate the inference of looped language models. &amp;#x27;Floodgates&amp;#x27; is a simple self-speculative decoding method that appends a block of mask tokens as a suffix and learns via low-rank adaptation to draft these tokens in parallel. It is the fastest lossless decoding method in most cases, attaining up to 7.5x acceleration. This speedup is enabled by all-depth training of looped models.&lt;/p&gt;
+&lt;h4&gt;&lt;a href="https://danni763618.typeform.com/to/H1tYViME"&gt;Become a founding member of TLDR&amp;#x27;s community&lt;/a&gt; &lt;small&gt;· 2 minute form&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;TLDR is launching a curated community for AI builders to discuss best practices and the latest AI news. The best links and comments will be featured in TLDR. &lt;a href="https://danni763618.typeform.com/to/H1tYViME"&gt;Apply here to join.&lt;/a&gt;&lt;/p&gt;
+&lt;h3&gt;🎁 Miscellaneous&lt;/h3&gt;
+&lt;h4&gt;&lt;a href="https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/"&gt;Cursor has been officially Grok-ified&lt;/a&gt; &lt;small&gt;· 2 minute read&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;Cursor is now Grok Build. For existing Cursor users, the app now has a new name, but it retains many of the features that made it popular in the first place. SpaceX&amp;#x27;s terminal tool still has the same interface, but it now runs on Cursor&amp;#x27;s software to coordinate coding agents. Users will need to tag @Build instead of @Cursor in apps like Slack and GitHub starting on December 7.&lt;/p&gt;
+&lt;h4&gt;&lt;a href="https://tldr.tech/community/t/do-you-own-local-ai-hardware-what-do-you-use-it-for-and-was-it-worth-i"&gt;Do you own local AI hardware? What do you use it for, and was it worth it?&lt;/a&gt; &lt;small&gt;· TLDR Community&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;Readers built a family voice assistant on a laptop with a broken screen, made a $900 workstation that matched a $3,500 Mac, and bought two DGX Sparks that paid off because clients funded the models. One doubts local hardware will ever be cost efficient outside work that can&amp;#x27;t be done in the cloud. &lt;a href="https://tldr.tech/community/t/do-you-own-local-ai-hardware-what-do-you-use-it-for-and-was-it-worth-i"&gt;What's your setup? →&lt;/a&gt;&lt;/p&gt;
+&lt;h4&gt;&lt;a href="https://thezvi.wordpress.com/2026/11/30/openai-shares-perplexity-as-measure-of-intelligence/"&gt;OpenAI Shares Perplexity As Measure of Intelligence&lt;/a&gt; &lt;small&gt;· 14 minute read&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;OpenAI, led by Chief Scientist Jakub Pachocki, advocates using perplexity, or pretraining loss, as a standardized metric to evaluate AI models and establish shared safety standards across the industry. This initiative could enhance transparency and help track the development and capabilities of AI effectively. Challenges exist, such as variability across tokenizers and training regimens, but the move seeks to foster a cooperative approach among labs like Anthropic and Google to manage AI progress responsibly.&lt;/p&gt;
+&lt;h3&gt;⚡️ Quick Links&lt;/h3&gt;
+&lt;h4&gt;&lt;a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"&gt;AWS Quick&amp;#x27;s New AI-Native Productivity Tools&lt;/a&gt; &lt;small&gt;· 10 minute read&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;AWS added Quick Docs, Quick Sheets, and Quick Slides to AWS Quick, its AI workspace, so people and agents can edit the same files together.&lt;/p&gt;
+&lt;h4&gt;&lt;a href="https://allenai.org/blog/olmicro"&gt;Olmicro: Efficient Hybrid Models&lt;/a&gt; &lt;small&gt;· 7 minute read&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;Olmicro is a family of fully open small language models built for research on modest hardware.&lt;/p&gt;
+&lt;h4&gt;&lt;a href="https://mistral.ai/news/mistral-multimodal-embed/"&gt;Mistral Multimodal Embed&lt;/a&gt; &lt;small&gt;· 5 minute read&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;Mistral Multimodal Embed is an open-weight 1.2B-parameter model that maps images, videos, and text into one shared space for search and classification.&lt;/p&gt;
+&lt;h4&gt;&lt;a href="https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html"&gt;AI Is Now Smarter Than George Hotz&lt;/a&gt; &lt;small&gt;· 3 minute read&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;George Hotz says GPT-6.2 Astra now writes small blocks of code better than he does, and Gemini 4 Neon beats him at GPU kernels.&lt;/p&gt;
+&lt;h4&gt;&lt;a href="https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"&gt;Claude projects now in beta on Team and Enterprise plans&lt;/a&gt; &lt;small&gt;· 4 minute read&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;Claude projects are now in beta on Team and Enterprise plans, enabling users to manage work in a single streamlined conversation.&lt;/p&gt;
+&lt;h4&gt;&lt;a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls"&gt;Google Adds an AI Training Opt-Out for Search History&lt;/a&gt; &lt;small&gt;· 1 minute read&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;Google will let users keep Search Services History on while opting out of generative AI training on their future activity across Search, Maps, and Shopping.&lt;/p&gt;</content:encoded>
+    </item>
     <item>
       <title>Gemini account bans 🛑, Nvidia Auto-ontology 🧠, Claude sabotage rumors 🥷</title>
       <link>https://tldr.tech/ai/2026-11-30</link>
@@ -1159,67 +1229,6 @@
 &lt;p&gt;This post explains how state machines enforce agent permissions, approvals, retries, and completion criteria outside model prompts.&lt;/p&gt;
 &lt;h4&gt;&lt;a href="https://substack.hadley.nz/p/how-much-do-tokens-really-cost"&gt;How much do tokens really cost?&lt;/a&gt; &lt;small&gt;· 6 minute read&lt;/small&gt;&lt;/h4&gt;
 &lt;p&gt;AI tokens&amp;#x27; pricing appears sustainable, as competition among providers is driving down costs.&lt;/p&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Claude Message Threads 🧵, Astra 6.2 spotted 👀, Anthropic nears RSI 🔄</title>
-      <link>https://tldr.tech/ai/2026-11-03</link>
-      <guid isPermaLink="true">https://tldr.tech/ai/2026-11-03</guid>
-      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
-      <dc:creator>TLDR</dc:creator>
-      <category>TLDR AI</category>
-      <description>• GPT-6.2 Astra appears in Codex usage ahead of possible launch
-• Anthropic Warns It May Be Close to Self-Improving AI
-• Claude Introduces Message Threads
-• How to Train a Swarm
-• The Hitchhiker's Guide to Training on Compute Islands
-• Lessons from building Copilot Cowork
-• GPU-accelerated Weight Teleportation
-• Harness 2: executing agent code as it streams
-• NVIDIA's Cosmos Framework
-• OpenAI is finally merging ChatGPT's Chat and Work tabs
-• LLMs are not superhuman at reading and writing neural network weights
-• Anthropic releases amended IPO prospectus with third-quarter financials
-• Limit what agents learn about private repos with enclaves
-• OpenAI Introduces LifeVal to Measure AI Performance on Everyday Tasks
-• Teaching Qwen Why
-• Elon Musk Limits Grok Bot Usage Over Rising Costs</description>
-      <content:encoded>&lt;h3&gt;🚀 Headlines &amp;amp; Launches&lt;/h3&gt;
-&lt;h4&gt;&lt;a href="https://www.testingcatalog.com/gpt-6-2-astra-appears-codex-usage/"&gt;GPT-6.2 Astra appears in Codex usage ahead of possible launch&lt;/a&gt; &lt;small&gt;· 3 minute read&lt;/small&gt;&lt;/h4&gt;
-&lt;p&gt;GPT-6.2-Astra has started appearing in Codex usage breakdowns. The requests are likely being quietly routed to the new model as part of an A/B test or a staged rollout. A public launch could be days away. OpenAI reportedly decided to skip GPT-6.1 Astra due to concerns about deception and scope.&lt;/p&gt;
-&lt;h4&gt;&lt;a href="https://techcrunch.com/2026/11/02/anthropic-warns-that-its-very-close-to-rsi-capability-aka-self-building-ai/"&gt;Anthropic Warns It May Be Close to Self-Improving AI&lt;/a&gt; &lt;small&gt;· 3 minute read&lt;/small&gt;&lt;/h4&gt;
-&lt;p&gt;Anthropic disclosed in its updated IPO filing that it may soon reach its internal definition of recursive self-improvement (RSI), where AI systems help develop increasingly capable AI models.&lt;/p&gt;
-&lt;h4&gt;&lt;a href="https://claude.com/resources/articles/message-threads"&gt;Claude Introduces Message Threads&lt;/a&gt; &lt;small&gt;· 2 minute read&lt;/small&gt;&lt;/h4&gt;
-&lt;p&gt;Anthropic released message threads in public beta, allowing agents to send only new messages instead of resending their entire conversation history. The feature reduced median time to first token by approximately 35% for requests with 500K–1M tokens, without changing token usage.&lt;/p&gt;
-&lt;h3&gt;🧠 Deep Dives &amp;amp; Analysis&lt;/h3&gt;
-&lt;h4&gt;&lt;a href="https://www.gr.inc/blog/how-to-train-a-swarm"&gt;How to Train a Swarm&lt;/a&gt; &lt;small&gt;· 19 minute read&lt;/small&gt;&lt;/h4&gt;
-&lt;p&gt;Swarms are AI systems where multiple agents cooperate towards a shared goal. This post discusses a technique called collective inference-time scaling, where agents scale the amount of useful work performed in parallel and the communication needed to achieve it. It also explains how to design incentives for parallel work, and covers the general topic of designing incentives for reinforcement learning.&lt;/p&gt;
-&lt;h4&gt;&lt;a href="https://www.coreauto.com/hitchhikers-guide-to-training-on-compute-islands"&gt;The Hitchhiker&amp;#x27;s Guide to Training on Compute Islands&lt;/a&gt; &lt;small&gt;· 18 minute read&lt;/small&gt;&lt;/h4&gt;
-&lt;p&gt;Being able to train reliably on multiple smaller clusters widens the usable training pool for frontier training. A single run could mix accelerator generations and vendors as each island runs on its own schedule. Older generations or less common chips could also participate in a frontier run. One risk with this model is that integrity and safety may become harder when models are trained across providers, as one faulty or compromised site can quietly degrade or tamper with models in ways that are harder to trace.&lt;/p&gt;
-&lt;h4&gt;&lt;a href="https://commandline.microsoft.com/how-we-built-copilot-cowork-python-to-rust-migration/"&gt;Lessons from building Copilot Cowork&lt;/a&gt; &lt;small&gt;· 21 minute read&lt;/small&gt;&lt;/h4&gt;
-&lt;p&gt;Microsoft&amp;#x27;s Copilot Cowork, an AI-driven agentic execution layer, achieved global availability in four and a half months, switching its runtime from Python to Rust while live. Key practices included writing clear specs before coding, running narrow agents with clear boundaries, and ensuring automated checks genuinely verify code changes. The transition to Rust improved efficiency and highlighted the importance of clear testing, boundary setting, and human oversight in the development process.&lt;/p&gt;
-&lt;h3&gt;👨‍💻 Engineering &amp;amp; Research&lt;/h3&gt;
-&lt;h4&gt;&lt;a href="https://humansand.ai/blog/gpu-accelerated-weight-teleportation"&gt;GPU-accelerated Weight Teleportation&lt;/a&gt; &lt;small&gt;· 17 minute read&lt;/small&gt;&lt;/h4&gt;
-&lt;p&gt;GPU-accelerated Weight Teleportation optimizes RL training by improving weight syncing between trainers and samplers, reducing pause times to under 0.23 seconds. This is achieved using a co-designed compression/decompression pipeline with GPU-accelerated parallel processing, utilizing efficient codecs like LZ4 and Snappy, combined with a Zstd layer.&lt;/p&gt;
-&lt;h4&gt;&lt;a href="https://framer.com/blog/harness-2/"&gt;Harness 2: executing agent code as it streams&lt;/a&gt; &lt;small&gt;· 6 minute read&lt;/small&gt;&lt;/h4&gt;
-&lt;p&gt;Framer&amp;#x27;s Harness 2 significantly upgrades the agent&amp;#x27;s execution process, allowing entire workflows in one program, achieving up to 33% cost reduction and 20% faster execution. This is done by executing JavaScript as it streams in, avoiding multiple model calls and using eager execution and early cancellation to enhance efficiency. The redesign also replaces DSL with method calls for real-time updates, making task execution streamlined for both in-app and external agents, reducing tool steps by 43% and cached input tokens by 39% per message.&lt;/p&gt;
-&lt;h4&gt;&lt;a href="https://developer.nvidia.com/blog/build-world-models-for-interactive-simulation-with-nvidia-cosmos/"&gt;NVIDIA&amp;#x27;s Cosmos Framework&lt;/a&gt; &lt;small&gt;· 6 minute read&lt;/small&gt;&lt;/h4&gt;
-&lt;p&gt;NVIDIA introduced new Cosmos Framework capabilities for training, fine-tuning, reinforcement learning, and optimizing world models for physical AI. Developers can generate synchronized video and LiDAR simulations for robotics and autonomous vehicles, then deploy models through GPU-accelerated Cosmos NIM microservices.&lt;/p&gt;
-&lt;h3&gt;🎁 Miscellaneous&lt;/h3&gt;
-&lt;h4&gt;&lt;a href="https://techcrunch.com/2026/11/02/openai-is-finally-merging-chatgpts-chat-and-work-tabs/"&gt;OpenAI is finally merging ChatGPT&amp;#x27;s Chat and Work tabs&lt;/a&gt; &lt;small&gt;· 2 minute read&lt;/small&gt;&lt;/h4&gt;
-&lt;p&gt;OpenAI plans to merge the Chat and Work tabs within the ChatGPT experience after an initial testing period with select users. Codex will remain a separate experience in the ChatGPT desktop app. The change will enable users to move from exploring ideas to having the chatbot complete work within the same space. Users can import files and plugins. Both ChatGPT and Codex will soon draw from the same allowance pool.&lt;/p&gt;
-&lt;h4&gt;&lt;a href="https://www.seangoedecke.com/llms-are-not-superhuman-at-reading-and-writing-neural-network-weights/"&gt;LLMs are not superhuman at reading and writing neural network weights&lt;/a&gt; &lt;small&gt;· 4 minute read&lt;/small&gt;&lt;/h4&gt;
-&lt;p&gt;A recent paper demonstrates GPT-6 Astra&amp;#x27;s ability to interact with neural network weights directly, surpassing human or conventional algorithm capabilities. Astra significantly improved a 0.8B Qwen LLM&amp;#x27;s mathematical skills by editing weights natively. While impressive, these capabilities reflect advanced problem-solving akin to skilled human researchers, not radically new AI capabilities.&lt;/p&gt;
-&lt;h4&gt;&lt;a href="https://www.cnbc.com/2026/11/02/anthropic-ant-s-1-quarter-financials.html"&gt;Anthropic releases amended IPO prospectus with third-quarter financials&lt;/a&gt; &lt;small&gt;· 1 minute read&lt;/small&gt;&lt;/h4&gt;
-&lt;p&gt;Anthropic&amp;#x27;s amended IPO prospectus reveals a 1,200% increase in revenue to $33.24 billion for the first nine months of 2026. The company reported a net loss of $104 billion for the same period. Anthropic&amp;#x27;s commitments for compute and infrastructure total approximately $895.4 billion.&lt;/p&gt;
-&lt;h3&gt;⚡️ Quick Links&lt;/h3&gt;
-&lt;h4&gt;&lt;a href="https://githubnext.com/posts/enclaves/"&gt;Limit what agents learn about private repos with enclaves&lt;/a&gt; &lt;small&gt;· 17 minute read&lt;/small&gt;&lt;/h4&gt;
-&lt;p&gt;Enclaves are a new security primitive for cross-repository GitHub Agentic Workflows that lets agents work on different repositories while limiting what they say to each other.&lt;/p&gt;
-&lt;h4&gt;&lt;a href="https://openai.com/index/lifeval/"&gt;OpenAI Introduces LifeVal to Measure AI Performance on Everyday Tasks&lt;/a&gt; &lt;small&gt;· 4 minute read&lt;/small&gt;&lt;/h4&gt;
-&lt;p&gt;LifeVal is a benchmark designed to evaluate AI performance on practical everyday tasks such as budgeting, finding childcare, and accessing government services.&lt;/p&gt;
-&lt;h4&gt;&lt;a href="https://www.lesswrong.com/posts/35yw2qGK7naFLAvcq/teaching-qwen-why-1"&gt;Teaching Qwen Why&lt;/a&gt; &lt;small&gt;· 47 minute read&lt;/small&gt;&lt;/h4&gt;
-&lt;p&gt;The research extends Anthropic&amp;#x27;s &amp;quot;Teaching Claude Why&amp;quot; methods to new models, focusing on reducing agentic misalignment through synthetic document finetuning (SDF) and supervised finetuning (SFT) with fictional stories and ethical dilemmas.&lt;/p&gt;
-&lt;h4&gt;&lt;a href="https://x.com/elonmusk/status/2116992258520064397"&gt;Elon Musk Limits Grok Bot Usage Over Rising Costs&lt;/a&gt; &lt;small&gt;· 2 minute read&lt;/small&gt;&lt;/h4&gt;
-&lt;p&gt;Elon Musk confirmed that Grok Bot usage limits were reduced after operating costs became unsustainably high relative to revenue.&lt;/p&gt;</content:encoded>
     </item>
   </channel>
 </rss>
