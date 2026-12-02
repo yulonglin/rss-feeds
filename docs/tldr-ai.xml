@@ -18,8 +18,8 @@
       <dc:creator>TLDR</dc:creator>
       <category>TLDR AI</category>
       <description>• Dario Amodei Calls to Pace the Frontier
-• People must remain in control of the future
 • Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026
+• People must remain in control of the future
 • Inside GitHub Copilot Code Review
 • Initial Weights an LLM Can Write as Code
 • Safety-case-based pacing is the wrong way to slow frontier AI right now
@@ -27,22 +27,22 @@
 • Project C2: new AWS technique spots the rare bugs the most advanced models miss
 • Looped Models are Fast Multi-Token Predictors
 • Become a founding member of TLDR's community
+• OpenAI Shares Perplexity As Measure of Intelligence
 • Cursor has been officially Grok-ified
 • Do you own local AI hardware? What do you use it for, and was it worth it?
-• OpenAI Shares Perplexity As Measure of Intelligence
-• AWS Quick's New AI-Native Productivity Tools
 • Olmicro: Efficient Hybrid Models
 • Mistral Multimodal Embed
 • AI Is Now Smarter Than George Hotz
 • Claude projects now in beta on Team and Enterprise plans
-• Google Adds an AI Training Opt-Out for Search History</description>
+• Google Adds an AI Training Opt-Out for Search History
+• AWS Quick's New AI-Native Productivity Tools</description>
       <content:encoded>&lt;h3&gt;🚀 Headlines &amp;amp; Launches&lt;/h3&gt;
 &lt;h4&gt;&lt;a href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2"&gt;Dario Amodei Calls to Pace the Frontier&lt;/a&gt; &lt;small&gt;· 14 minute read&lt;/small&gt;&lt;/h4&gt;
 &lt;p&gt;Anthropic delayed pretraining of its next model from November to January, mainly to improve security and alignment. CEO Dario Amodei also proposed frontier AI laws, such as a wait of perhaps 60 to 90 days before a much more capable model can help improve future models.&lt;/p&gt;
-&lt;h4&gt;&lt;a href="https://openai.com/index/people-must-remain-in-control-of-the-future/"&gt;People must remain in control of the future&lt;/a&gt; &lt;small&gt;· 4 minute read&lt;/small&gt;&lt;/h4&gt;
-&lt;p&gt;OpenAI believes that AI should maximize human empowerment and ensure that people remain in control of the future. The company believes it needs to continue building smarter AI, but it must preserve individual agency, freedom, and humanity&amp;#x27;s control over its own future. It has proposed evolving limits on how smart superintelligence becomes relative to people, and capability thresholds where sufficient safeguards will need to be demonstrated. OpenAI has committed to publishing its perplexity progress over time to help establish a shared measure of AI progress.&lt;/p&gt;
 &lt;h4&gt;&lt;a href="https://x.com/OpenRouter/status/2127441848339988867"&gt;Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026&lt;/a&gt; &lt;small&gt;· 1 minute read&lt;/small&gt;&lt;/h4&gt;
 &lt;p&gt;Google was also the top model maker by total spend across the platform. Gemini Neon 4 is now available on OpenRouter. A chart showing the share of dollars spent on models from Google and Anthropic daily on OpenRouter since October 1 is available.&lt;/p&gt;
+&lt;h4&gt;&lt;a href="https://openai.com/index/people-must-remain-in-control-of-the-future/"&gt;People must remain in control of the future&lt;/a&gt; &lt;small&gt;· 4 minute read&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;OpenAI believes that AI should maximize human empowerment and ensure that people remain in control of the future. The company believes it needs to continue building smarter AI, but it must preserve individual agency, freedom, and humanity&amp;#x27;s control over its own future. It has proposed evolving limits on how smart superintelligence becomes relative to people, and capability thresholds where sufficient safeguards will need to be demonstrated. OpenAI has committed to publishing its perplexity progress over time to help establish a shared measure of AI progress.&lt;/p&gt;
 &lt;h3&gt;🧠 Deep Dives &amp;amp; Analysis&lt;/h3&gt;
 &lt;h4&gt;&lt;a href="https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"&gt;Inside GitHub Copilot Code Review&lt;/a&gt; &lt;small&gt;· 14 minute read&lt;/small&gt;&lt;/h4&gt;
 &lt;p&gt;GitHub rebuilt Copilot code review to run several independent AI reviewers on different models, then merge their findings into one review.&lt;/p&gt;
@@ -60,15 +60,13 @@
 &lt;h4&gt;&lt;a href="https://danni763618.typeform.com/to/H1tYViME"&gt;Become a founding member of TLDR&amp;#x27;s community&lt;/a&gt; &lt;small&gt;· 2 minute form&lt;/small&gt;&lt;/h4&gt;
 &lt;p&gt;TLDR is launching a curated community for AI builders to discuss best practices and the latest AI news. The best links and comments will be featured in TLDR. &lt;a href="https://danni763618.typeform.com/to/H1tYViME"&gt;Apply here to join.&lt;/a&gt;&lt;/p&gt;
 &lt;h3&gt;🎁 Miscellaneous&lt;/h3&gt;
+&lt;h4&gt;&lt;a href="https://thezvi.wordpress.com/2026/11/30/openai-shares-perplexity-as-measure-of-intelligence/"&gt;OpenAI Shares Perplexity As Measure of Intelligence&lt;/a&gt; &lt;small&gt;· 14 minute read&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;OpenAI, led by Chief Scientist Jakub Pachocki, advocates using perplexity, or pretraining loss, as a standardized metric to evaluate AI models and establish shared safety standards across the industry. This initiative could enhance transparency and help track the development and capabilities of AI effectively. Challenges exist, such as variability across tokenizers and training regimens, but the move seeks to foster a cooperative approach among labs like Anthropic and Google to manage AI progress responsibly.&lt;/p&gt;
 &lt;h4&gt;&lt;a href="https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/"&gt;Cursor has been officially Grok-ified&lt;/a&gt; &lt;small&gt;· 2 minute read&lt;/small&gt;&lt;/h4&gt;
 &lt;p&gt;Cursor is now Grok Build. For existing Cursor users, the app now has a new name, but it retains many of the features that made it popular in the first place. SpaceX&amp;#x27;s terminal tool still has the same interface, but it now runs on Cursor&amp;#x27;s software to coordinate coding agents. Users will need to tag @Build instead of @Cursor in apps like Slack and GitHub starting on December 7.&lt;/p&gt;
 &lt;h4&gt;&lt;a href="https://tldr.tech/community/t/do-you-own-local-ai-hardware-what-do-you-use-it-for-and-was-it-worth-i"&gt;Do you own local AI hardware? What do you use it for, and was it worth it?&lt;/a&gt; &lt;small&gt;· TLDR Community&lt;/small&gt;&lt;/h4&gt;
 &lt;p&gt;Readers built a family voice assistant on a laptop with a broken screen, made a $900 workstation that matched a $3,500 Mac, and bought two DGX Sparks that paid off because clients funded the models. One doubts local hardware will ever be cost efficient outside work that can&amp;#x27;t be done in the cloud. &lt;a href="https://tldr.tech/community/t/do-you-own-local-ai-hardware-what-do-you-use-it-for-and-was-it-worth-i"&gt;What's your setup? →&lt;/a&gt;&lt;/p&gt;
-&lt;h4&gt;&lt;a href="https://thezvi.wordpress.com/2026/11/30/openai-shares-perplexity-as-measure-of-intelligence/"&gt;OpenAI Shares Perplexity As Measure of Intelligence&lt;/a&gt; &lt;small&gt;· 14 minute read&lt;/small&gt;&lt;/h4&gt;
-&lt;p&gt;OpenAI, led by Chief Scientist Jakub Pachocki, advocates using perplexity, or pretraining loss, as a standardized metric to evaluate AI models and establish shared safety standards across the industry. This initiative could enhance transparency and help track the development and capabilities of AI effectively. Challenges exist, such as variability across tokenizers and training regimens, but the move seeks to foster a cooperative approach among labs like Anthropic and Google to manage AI progress responsibly.&lt;/p&gt;
 &lt;h3&gt;⚡️ Quick Links&lt;/h3&gt;
-&lt;h4&gt;&lt;a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"&gt;AWS Quick&amp;#x27;s New AI-Native Productivity Tools&lt;/a&gt; &lt;small&gt;· 10 minute read&lt;/small&gt;&lt;/h4&gt;
-&lt;p&gt;AWS added Quick Docs, Quick Sheets, and Quick Slides to AWS Quick, its AI workspace, so people and agents can edit the same files together.&lt;/p&gt;
 &lt;h4&gt;&lt;a href="https://allenai.org/blog/olmicro"&gt;Olmicro: Efficient Hybrid Models&lt;/a&gt; &lt;small&gt;· 7 minute read&lt;/small&gt;&lt;/h4&gt;
 &lt;p&gt;Olmicro is a family of fully open small language models built for research on modest hardware.&lt;/p&gt;
 &lt;h4&gt;&lt;a href="https://mistral.ai/news/mistral-multimodal-embed/"&gt;Mistral Multimodal Embed&lt;/a&gt; &lt;small&gt;· 5 minute read&lt;/small&gt;&lt;/h4&gt;
@@ -78,7 +76,9 @@
 &lt;h4&gt;&lt;a href="https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"&gt;Claude projects now in beta on Team and Enterprise plans&lt;/a&gt; &lt;small&gt;· 4 minute read&lt;/small&gt;&lt;/h4&gt;
 &lt;p&gt;Claude projects are now in beta on Team and Enterprise plans, enabling users to manage work in a single streamlined conversation.&lt;/p&gt;
 &lt;h4&gt;&lt;a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls"&gt;Google Adds an AI Training Opt-Out for Search History&lt;/a&gt; &lt;small&gt;· 1 minute read&lt;/small&gt;&lt;/h4&gt;
-&lt;p&gt;Google will let users keep Search Services History on while opting out of generative AI training on their future activity across Search, Maps, and Shopping.&lt;/p&gt;</content:encoded>
+&lt;p&gt;Google will let users keep Search Services History on while opting out of generative AI training on their future activity across Search, Maps, and Shopping.&lt;/p&gt;
+&lt;h4&gt;&lt;a href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"&gt;AWS Quick&amp;#x27;s New AI-Native Productivity Tools&lt;/a&gt; &lt;small&gt;· 10 minute read&lt;/small&gt;&lt;/h4&gt;
+&lt;p&gt;AWS added Quick Docs, Quick Sheets, and Quick Slides to AWS Quick, its AI workspace, so people and agents can edit the same files together.&lt;/p&gt;</content:encoded>
     </item>
     <item>
       <title>Gemini account bans 🛑, Nvidia Auto-ontology 🧠, Claude sabotage rumors 🥷</title>
@@ -425,7 +425,7 @@
 &lt;p&gt;Anthropic embraces being atypical because it believes the artificial intelligence future will be anything but normal. Dario Amodei, 43, the company&amp;#x27;s chief executive, is Anthropic&amp;#x27;s ideological leader. He has one direct report, his chief of staff and sister, Daniela Amodei, 29. The company has made some unusual choices, and it screens out new hires with culture interviews. This article looks at the Amodeis and how they created a company culture in their likeness.&lt;/p&gt;
 &lt;h4&gt;&lt;a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"&gt;Lean verification of the Riemann Hypothesis&lt;/a&gt; &lt;small&gt;· 3 minute read&lt;/small&gt;&lt;/h4&gt;
 &lt;p&gt;Levent Alpöge released a proof of the Riemann Hypothesis as a Lean library comprising 17 million lines of code on November 20. The Lean and Mathlib communities have full confidence that Alpöge&amp;#x27;s proof of the Riemann Hypothesis is correct. Alpöge&amp;#x27;s library compiles correctly, and the code proves the correct statement. It is expected that the mathematical community will help explain the ideas in the proof in the coming weeks.&lt;/p&gt;
-&lt;h4&gt;&lt;a href="https://community.tldr.tech/t/what-s-your-ai-prediction-for-2027"&gt;What&amp;#x27;s your AI prediction for 2027?&lt;/a&gt; &lt;small&gt;· TLDR Community&lt;/small&gt;&lt;/h4&gt;
+&lt;h4&gt;&lt;a href="https://tldr.tech/community/t/what-s-your-ai-prediction-for-2027"&gt;What&amp;#x27;s your AI prediction for 2027?&lt;/a&gt; &lt;small&gt;· TLDR Community&lt;/small&gt;&lt;/h4&gt;
 &lt;p&gt;By the end of 2027, office work will no longer use frontier models, and picking a model yourself could feel as archaic as tweaking its temperature. &lt;a href="https://tldr.tech/community/t/what-s-your-ai-prediction-for-2027"&gt;What are your predictions for 2027? →&lt;/a&gt;&lt;/p&gt;
 &lt;h3&gt;⚡️ Quick Links&lt;/h3&gt;
 &lt;h4&gt;&lt;a href="https://x.com/geminiapp/status/2123813017855103449"&gt;Say hello to GIFs in Gemini&lt;/a&gt; &lt;small&gt;· 1 minute read&lt;/small&gt;&lt;/h4&gt;
@@ -484,7 +484,7 @@
 &lt;h4&gt;&lt;a href="https://stripe.dev/blog/stripe-integration-evals-methodology"&gt;Stripe evals: Measuring real-world coding agent performance&lt;/a&gt; &lt;small&gt;· 13 minute read&lt;/small&gt;&lt;/h4&gt;
 &lt;p&gt;Coding harnesses, when paired with frontier models, can produce working end-to-end Stripe integrations, although they may not necessarily follow all best practices. Stripe evals is a benchmark that helps Stripe understand how different coding agents and models integrate Stripe. It measures how well coding agents build high-quality integrations given realistic, well-specified scenarios driven by a role-playing agent. The benchmark provides guidance on how the company can steer agents better to achieve better outcomes for businesses using Stripe.&lt;/p&gt;
 &lt;h3&gt;🎁 Miscellaneous&lt;/h3&gt;
-&lt;h4&gt;&lt;a href="https://community.tldr.tech/t/weekly-what-s-your-unpopular-opinion-about-ai"&gt;What&amp;#x27;s your unpopular opinion about AI?&lt;/a&gt; &lt;small&gt;· TLDR Community&lt;/small&gt;&lt;/h4&gt;
+&lt;h4&gt;&lt;a href="https://tldr.tech/community/t/weekly-what-s-your-unpopular-opinion-about-ai"&gt;What&amp;#x27;s your unpopular opinion about AI?&lt;/a&gt; &lt;small&gt;· TLDR Community&lt;/small&gt;&lt;/h4&gt;
 &lt;p&gt;Personality and writing are the top determinants of perceived model quality, AI safety is underrated, TypeScript will decline, read more and &lt;a href="https://tldr.tech/community/t/weekly-what-s-your-unpopular-opinion-about-ai"&gt;post your own unpopular opinion here!&lt;/a&gt;&lt;/p&gt;
 &lt;h4&gt;&lt;a href="https://institute.deepmind.com/essays/what-comes-after-agi/"&gt;What comes after AGI?&lt;/a&gt; &lt;small&gt;· 18 minute read&lt;/small&gt;&lt;/h4&gt;
 &lt;p&gt;Artificial general intelligence (AGI) is now within reach, so we can no longer put off seriously considering what will come next. AI achieving artificial general superintelligence (ASI) will have a profound impact on science, the economy, and society at a scale much greater than AGI itself. Preparing for that shift will require mapping the possible roads from AGI to ASI and building rigorous, reliable ways to track progress.&lt;/p&gt;

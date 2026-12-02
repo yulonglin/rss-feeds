@@ -9,7 +9,28 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <atom:link href="https://feeds.yulonglin.com/scholar-inbox.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://www.scholar-inbox.com/" rel="via" type="text/html" />
-    <lastBuildDate>Mon, 30 Nov 2026 12:36:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 15:33:53 +0000</lastBuildDate>
+    <item>
+      <title>Scholar Inbox, 1 Dec 2026: 5 papers</title>
+      <link>https://www.scholar-inbox.com/</link>
+      <guid isPermaLink="false">scholar-inbox:8b67716d39d203f6</guid>
+      <pubDate>Tue, 01 Dec 2026 15:33:53 +0000</pubDate>
+      <dc:creator>Scholar Inbox</dc:creator>
+      <category>Paper digest</category>
+      <description>• Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind Deception Probes
+• Uncovering Hidden Propensities in Language Models via Limited-Parameter Finetuning
+• Spontaneous reasoning reorders language models' gains from chain-of-thought
+• Guessing Without Momentum: A Language Model States the Rules but Skips the Test
+• Answering At Any Cost: Frontier LLMs Are Consequence-Insensitive</description>
+      <content:encoded>&lt;p&gt;Matched 168 of 3990 new papers; the top 5 are below.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=Internalizing+Goodhart%27s+Law%3A+Reinforcement+Learning+Can+Change+a+Model%27s+Judgment+Standard+and+Blind+Deception+Probes&amp;amp;searchtype=title"&gt;&lt;strong&gt;Internalizing Goodhart's Law: Reinforcement Learning Can Change a Model's Judgment Standard and Blind Deception Probes&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Junran Wang, Qirui Jin, Zehao Jin&lt;br&gt;&lt;small&gt;ArXiv 2026 (November 28) · relevance 96&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="https://scholar.google.com/scholar?q=%22Uncovering+Hidden+Propensities+in+Language+Models+via+Limited-Parameter+Finetuning%22"&gt;&lt;strong&gt;Uncovering Hidden Propensities in Language Models via Limited-Parameter Finetuning&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Boyd Kane, Jo J. Jiao, Bryce Woodworth, Elizabeth Donoway, Alex Cloud, Alexander Matt Turner&lt;br&gt;&lt;small&gt;relevance 93&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=Spontaneous+reasoning+reorders+language+models%27+gains+from+chain-of-thought&amp;amp;searchtype=title"&gt;&lt;strong&gt;Spontaneous reasoning reorders language models' gains from chain-of-thought&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Dean Ariel, Eyal Hadad, Harel Navon, Tomer Hamuel, Ran Balicer, Seffi Cohen&lt;br&gt;&lt;small&gt;ArXiv 2026 (November 27) · relevance 91&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=Guessing+Without+Momentum%3A+A+Language+Model+States+the+Rules+but+Skips+the+Test&amp;amp;searchtype=title"&gt;&lt;strong&gt;Guessing Without Momentum: A Language Model States the Rules but Skips the Test&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Andrei Aioanei, Jens Lehmann, Sahar Vahdati&lt;br&gt;&lt;small&gt;ArXiv 2026 (November 30) · relevance 87&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="https://scholar.google.com/scholar?q=%22Answering+At+Any+Cost%3A+Frontier+LLMs+Are+Consequence-Insensitive%22"&gt;&lt;strong&gt;Answering At Any Cost: Frontier LLMs Are Consequence-Insensitive&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Arka Pal, Louai Zahran, Au Kwok Chun, Rahul Krishna Thomas, Kevin David Hayes, Adam Block, Micah Goldblum&lt;br&gt;&lt;small&gt;relevance 86&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;/ol&gt;</content:encoded>
+    </item>
     <item>
       <title>Scholar Inbox, 30 Nov 2026: 5 papers</title>
       <link>https://www.scholar-inbox.com/</link>
