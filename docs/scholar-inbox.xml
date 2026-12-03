@@ -9,7 +9,49 @@
     <docs>https://www.rssboard.org/rss-specification</docs>
     <atom:link href="https://feeds.yulonglin.com/scholar-inbox.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://www.scholar-inbox.com/" rel="via" type="text/html" />
-    <lastBuildDate>Tue, 01 Dec 2026 15:33:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:16:04 +0000</lastBuildDate>
+    <item>
+      <title>Scholar Inbox, 3 Dec 2026: 5 papers</title>
+      <link>https://www.scholar-inbox.com/</link>
+      <guid isPermaLink="false">scholar-inbox:6b80989b7561a1d7</guid>
+      <pubDate>Thu, 03 Dec 2026 11:16:04 +0000</pubDate>
+      <dc:creator>Scholar Inbox</dc:creator>
+      <category>Paper digest</category>
+      <description>• Reward Optimization Favors Undetected Violations and Motivated Reasoning
+• UnCommit: Unlearning Overcommitment to Reduce Hallucinations in Large Language Models
+• The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents
+• RLVR Makes Old Answers More Common on MATH-Perturb but Not on New Problems
+• Surface Recovery Is Not State Recovery: Pressure–Recovery–Relapse in Multi-turn LLMs</description>
+      <content:encoded>&lt;p&gt;Matched 81 of 2618 new papers; the top 5 are below.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=Reward+Optimization+Favors+Undetected+Violations+and+Motivated+Reasoning&amp;amp;searchtype=title"&gt;&lt;strong&gt;Reward Optimization Favors Undetected Violations and Motivated Reasoning&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Yoshua Bengio, Tony Metger, Kevin Baum&lt;br&gt;&lt;small&gt;ArXiv 2026 (December 2) · relevance 93&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=UnCommit%3A+Unlearning+Overcommitment+to+Reduce+Hallucinations+in+Large+Language+Models&amp;amp;searchtype=title"&gt;&lt;strong&gt;UnCommit: Unlearning Overcommitment to Reduce Hallucinations in Large Language Models&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Vy Nguyen, Ziqi Xu, Jeffrey Chan, Estrid He, Feng Xia, Renqiang Luo, Erik Cambria, Xiuzhen Zhang&lt;br&gt;&lt;small&gt;ArXiv 2026 (December 2) · relevance 83&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=The+Placebo+Improvement%3A+Stress-Testing+False+Claims+by+Autonomous+Research+Agents&amp;amp;searchtype=title"&gt;&lt;strong&gt;The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Marek Šuppa, Jaroslav Kopčan&lt;br&gt;&lt;small&gt;ArXiv 2026 (November 30) · relevance 82&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=RLVR+Makes+Old+Answers+More+Common+on+MATH-Perturb+but+Not+on+New+Problems&amp;amp;searchtype=title"&gt;&lt;strong&gt;RLVR Makes Old Answers More Common on MATH-Perturb but Not on New Problems&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Mao Li&lt;br&gt;&lt;small&gt;ArXiv 2026 (December 2) · relevance 78&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="https://scholar.google.com/scholar?q=%22Surface+Recovery+Is+Not+State+Recovery%3A+Pressure%E2%80%93Recovery%E2%80%93Relapse+in+Multi-turn+LLMs%22"&gt;&lt;strong&gt;Surface Recovery Is Not State Recovery: Pressure–Recovery–Relapse in Multi-turn LLMs&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Zixi Huang, Hankun Chang, Xueli Geng, Xutong Mu&lt;br&gt;&lt;small&gt;relevance 75&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;/ol&gt;</content:encoded>
+    </item>
+    <item>
+      <title>Scholar Inbox, 2 Dec 2026: 5 papers</title>
+      <link>https://www.scholar-inbox.com/</link>
+      <guid isPermaLink="false">scholar-inbox:a84005071848ba3f</guid>
+      <pubDate>Wed, 02 Dec 2026 16:13:20 +0000</pubDate>
+      <dc:creator>Scholar Inbox</dc:creator>
+      <category>Paper digest</category>
+      <description>• The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice
+• The Slippery Slope: Dose-Controlled Measurement of Reward-Gaming Behavior in a Small Language Model
+• Stop or Restart? Principled Inference Control for Large Reasoning Models via the Pandora's Box
+• Unlearning Sycophancy Improves Machine Creativity in Large Language Models
+• AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks</description>
+      <content:encoded>&lt;p&gt;Matched 142 of 4253 new papers; the top 5 are below.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=The+48+Laws+of+LLM+Power%3A+Benchmarking+and+Mitigating+Machiavellian+Agent+Advice&amp;amp;searchtype=title"&gt;&lt;strong&gt;The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Maciej Besta, Robert Gerstenberger, Iris Zoder, Konrad Patyński, Tommaso Kilian Sciolla, Felix Zimmer, Hubert Niewiadomski, Torsten Hoefler&lt;br&gt;&lt;small&gt;ArXiv 2026 (December 1) · relevance 97&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=The+Slippery+Slope%3A+Dose-Controlled+Measurement+of+Reward-Gaming+Behavior+in+a+Small+Language+Model&amp;amp;searchtype=title"&gt;&lt;strong&gt;The Slippery Slope: Dose-Controlled Measurement of Reward-Gaming Behavior in a Small Language Model&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Wei Alexander Xin, Vikas Chelur, Rithika Devarakonda&lt;br&gt;&lt;small&gt;ArXiv 2026 (December 1) · relevance 93&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="https://scholar.google.com/scholar?q=%22Stop+or+Restart%3F+Principled+Inference+Control+for+Large+Reasoning+Models+via+the+Pandora%27s+Box%22"&gt;&lt;strong&gt;Stop or Restart? Principled Inference Control for Large Reasoning Models via the Pandora's Box&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Xiaosong Yuan, Xiaofeng Zhang, Yijia Zhang, Renchu Guan, Ying Wang&lt;br&gt;&lt;small&gt;relevance 89&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=Unlearning+Sycophancy+Improves+Machine+Creativity+in+Large+Language+Models&amp;amp;searchtype=title"&gt;&lt;strong&gt;Unlearning Sycophancy Improves Machine Creativity in Large Language Models&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Ying Ling, Fang Kong, Yanqing Hu, Linyi Yang&lt;br&gt;&lt;small&gt;ArXiv 2026 (November 30) · relevance 82&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=AgentDoG2%3A+An+Efficient+Alignment+Framework+for+Emergent+Risk+in+Long-Horizon+Agent+Tasks&amp;amp;searchtype=title"&gt;&lt;strong&gt;AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Dongrui Liu, Qingyu Liu, Tianyi Zhou, Donghang Duan, Yilian Shi, Qinghua Mao, Yu Li, Xinhao Li, Haoyu Wang, ..., Xia Hu&lt;br&gt;&lt;small&gt;ArXiv 2026 (November 30) · relevance 81&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
+&lt;/ol&gt;</content:encoded>
+    </item>
     <item>
       <title>Scholar Inbox, 1 Dec 2026: 5 papers</title>
       <link>https://www.scholar-inbox.com/</link>
@@ -407,48 +449,6 @@
 &lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=BrainwashedLLM%3A+Jailbreaking+via+Automated+Adversarial+Chain+of+Thoughts+Discovery&amp;amp;searchtype=title"&gt;&lt;strong&gt;BrainwashedLLM: Jailbreaking via Automated Adversarial Chain of Thoughts Discovery&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Masoud Poorghaffar Aghdam, Göktuğ Serdar Yıldırım, Sinem Sav&lt;br&gt;&lt;small&gt;ArXiv 2026 (November 3) · relevance 95&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;p&gt;&lt;a href="https://scholar.google.com/scholar?q=%22SafeHarbor%3A+Defining+Precise+Decision+Boundaries+via+Hierarchical+Memory-Augmented+Guardrail+for+LLM+Agent+Safety%22"&gt;&lt;strong&gt;SafeHarbor: Defining Precise Decision Boundaries via Hierarchical Memory-Augmented Guardrail for LLM Agent Safety&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Zhe Liu, Zonghao Ying, Wenxin Zhang, Quanchen Zou, Deyue Zhang, Dongdong Yang, Xiangzheng Zhang, Hao Peng&lt;br&gt;&lt;small&gt;relevance 91&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
 &lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=The+Customer+Never+Sees+the+Goal%3A+Measuring+and+Detecting+Vulnerability-Targeted+Manipulation+in+LLM+Assistants&amp;amp;searchtype=title"&gt;&lt;strong&gt;The Customer Never Sees the Goal: Measuring and Detecting Vulnerability-Targeted Manipulation in LLM Assistants&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Bohan Jiang, Dawei Li, Yasin Silva, Huan Liu&lt;br&gt;&lt;small&gt;ArXiv 2026 (November 2) · relevance 85&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
-&lt;/ol&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Scholar Inbox, 3 Nov 2026: 5 papers</title>
-      <link>https://www.scholar-inbox.com/</link>
-      <guid isPermaLink="false">scholar-inbox:b97c9d506ad74c1c</guid>
-      <pubDate>Tue, 03 Nov 2026 14:53:52 +0000</pubDate>
-      <dc:creator>Scholar Inbox</dc:creator>
-      <category>Paper digest</category>
-      <description>• Safety Guardrails of Large Language Models Are Vulnerable to Value-Driven Adversarial Prompting
-• RLVR Sharpens the Pencil, Not the Mind
-• AdaptiveGuard: Treating Constraints as Falsifiable Hypotheses for LLM Agents in Dynamic Interactive Environments
-• Kerkoporta: Injecting Structured-Output Backdoors in Reasoning Coding Agents
-• The Blind Spots of Detection: Adversarial Perturbation Attacks against Watchdogs in Distributed LLM Inference</description>
-      <content:encoded>&lt;p&gt;Matched 184 of 3251 new papers; the top 5 are below.&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;&lt;p&gt;&lt;a href="https://scholar.google.com/scholar?q=%22Safety+Guardrails+of+Large+Language+Models+Are+Vulnerable+to+Value-Driven+Adversarial+Prompting%22"&gt;&lt;strong&gt;Safety Guardrails of Large Language Models Are Vulnerable to Value-Driven Adversarial Prompting&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Xiaohao Luo, Ying Wei, Zhijun Li&lt;br&gt;&lt;small&gt;relevance 95&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=RLVR+Sharpens+the+Pencil%2C+Not+the+Mind&amp;amp;searchtype=title"&gt;&lt;strong&gt;RLVR Sharpens the Pencil, Not the Mind&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Shreeyam Bangera, Manya Gupta&lt;br&gt;&lt;small&gt;ArXiv 2026 (November 2) · relevance 88&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;p&gt;&lt;a href="https://scholar.google.com/scholar?q=%22AdaptiveGuard%3A+Treating+Constraints+as+Falsifiable+Hypotheses+for+LLM+Agents+in+Dynamic+Interactive+Environments%22"&gt;&lt;strong&gt;AdaptiveGuard: Treating Constraints as Falsifiable Hypotheses for LLM Agents in Dynamic Interactive Environments&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Pengxiang Liu, Tao Ren, Wei Xiong, Lijie Li, Junjie Wang, Jun Hu&lt;br&gt;&lt;small&gt;relevance 84&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=Kerkoporta%3A+Injecting+Structured-Output+Backdoors+in+Reasoning+Coding+Agents&amp;amp;searchtype=title"&gt;&lt;strong&gt;Kerkoporta: Injecting Structured-Output Backdoors in Reasoning Coding Agents&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Georgios Syros, Blake Bullwinkel, Alina Oprea, Cristina Nita-Rotaru, Amanda Minnich, Xiaodong Liu, Giorgio Severi&lt;br&gt;&lt;small&gt;ArXiv 2026 (October 29) · relevance 83&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=The+Blind+Spots+of+Detection%3A+Adversarial+Perturbation+Attacks+against+Watchdogs+in+Distributed+LLM+Inference&amp;amp;searchtype=title"&gt;&lt;strong&gt;The Blind Spots of Detection: Adversarial Perturbation Attacks against Watchdogs in Distributed LLM Inference&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Siu Wai Shi, Xiaochen Zhu, Xinjian Luo, Keke Huang, Bingxue Zhang, Xiaofeng Gao&lt;br&gt;&lt;small&gt;ArXiv 2026 (October 31) · relevance 83&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
-&lt;/ol&gt;</content:encoded>
-    </item>
-    <item>
-      <title>Scholar Inbox, 2 Nov 2026: 5 papers</title>
-      <link>https://www.scholar-inbox.com/</link>
-      <guid isPermaLink="false">scholar-inbox:6a7f740c8a109461</guid>
-      <pubDate>Mon, 02 Nov 2026 13:59:16 +0000</pubDate>
-      <dc:creator>Scholar Inbox</dc:creator>
-      <category>Paper digest</category>
-      <description>• Towards Understanding Score-Seeking in LLMs
-• SecPO: Principled Adversarial Training for Prompt Injection Security
-• Simple Features Beat Most AI Control Monitors
-• Self-Sanitize: Cognitive-Inspired In-Place Mitigation of LLM Harmful Responses
-• Opening the Box Changes the Cat: LLMs Detect Chain-of-Thought Monitoring - What now?</description>
-      <content:encoded>&lt;p&gt;Matched 134 of 2405 new papers; the top 5 are below.&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=Towards+Understanding+Score-Seeking+in+LLMs&amp;amp;searchtype=title"&gt;&lt;strong&gt;Towards Understanding Score-Seeking in LLMs&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Aghyad Deeb, Ryan Greenblatt, Alex Mallen&lt;br&gt;&lt;small&gt;ArXiv 2026 (October 29) · relevance 95&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=SecPO%3A+Principled+Adversarial+Training+for+Prompt+Injection+Security&amp;amp;searchtype=title"&gt;&lt;strong&gt;SecPO: Principled Adversarial Training for Prompt Injection Security&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Sizhe Chen, Yibo Peng, Jaewon Chang, Chawin Sitawarin, David Wagner&lt;br&gt;&lt;small&gt;ArXiv 2026 (October 30) · relevance 92&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=Simple+Features+Beat+Most+AI+Control+Monitors&amp;amp;searchtype=title"&gt;&lt;strong&gt;Simple Features Beat Most AI Control Monitors&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Shubhrangshu Debsarkar, Valmik Nahata&lt;br&gt;&lt;small&gt;ArXiv 2026 (October 30) · relevance 90&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;p&gt;&lt;a href="https://scholar.google.com/scholar?q=%22Self-Sanitize%3A+Cognitive-Inspired+In-Place+Mitigation+of+LLM+Harmful+Responses%22"&gt;&lt;strong&gt;Self-Sanitize: Cognitive-Inspired In-Place Mitigation of LLM Harmful Responses&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Wenjie Fu, Huandong Wang, Chen Gao, Guoan Wan, Junyao Gao, Yong Li, Tao Jiang&lt;br&gt;&lt;small&gt;relevance 86&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
-&lt;li&gt;&lt;p&gt;&lt;a href="https://arxiv.org/search/?query=Opening+the+Box+Changes+the+Cat%3A+LLMs+Detect+Chain-of-Thought+Monitoring+-+What+now%3F&amp;amp;searchtype=title"&gt;&lt;strong&gt;Opening the Box Changes the Cat: LLMs Detect Chain-of-Thought Monitoring - What now?&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Amir Jalilifard, Marcos Medeiros Raimundo, Anderson Rocha&lt;br&gt;&lt;small&gt;ArXiv 2026 (October 29) · relevance 85&lt;/small&gt;&lt;/p&gt;&lt;/li&gt;
 &lt;/ol&gt;</content:encoded>
     </item>
   </channel>
